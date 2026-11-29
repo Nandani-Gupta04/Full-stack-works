@@ -30,8 +30,6 @@ This project is a Student Registration Form created using HTML, CSS, and JavaScr
 4. Fill in the registration form.
 5. Click the Submit button.
 
-## 📸 Screenshots
-Add your project screenshots here.
 
 ## ♿ Accessibility
 The form has proper labels, fieldsets, and legends. It supports keyboard navigation and visible focus outlines. Required fields are marked with an asterisk. Input validation helps users enter correct information. Password hints are also provided to make the form easier to use.
