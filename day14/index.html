@@ -1,0 +1,104 @@
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<form id="form" action="#" method="post">
+    <main class="container">
+        <h1>Student Registration Form</h1>
+        <p>Fields marked * are required.</p>
+
+    <fieldset>
+        <legend>Personal Details</legend>
+         <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name"
+                       autocomplete="name" required>
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email"
+                       autocomplete="email" required>
+    <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone"
+                       pattern="[0-9]{10}"
+                       autocomplete="tel"
+                       title="Enter exactly 10 digits"
+                       required>
+<label for="age">Age *</label>
+                <input type="number" id="age" name="age"
+                       min="15" max="100" required>
+
+                <label for="password">Password *</label>
+                <input type="password" id="password" name="password"
+                       minlength="8"
+                       autocomplete="new-password"
+                       required>
+<small id="passwordHint">
+Password must contain at least 8 characters.
+</small>
+<label for="website">Website</label>
+                <input type="url" id="website" name="website"
+                       placeholder="https://example.com">
+    </fieldset>
+    <fieldset>
+         <legend>Course Details</legend>
+
+                <label for="course">Select Course *</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Select Course --</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="python">Python</option>
+                </select>
+<p>Gender *</p>
+
+                <div class="choice">
+                    <input type="radio" id="male" name="gender"
+                           value="Male" required>
+                    <label for="male">Male</label>
+                </div>
+
+                <div class="choice">
+                    <input type="radio" id="female" name="gender"
+                           value="Female">
+                    <label for="female">Female</label>
+                </div>
+
+                <div class="choice">
+                    <input type="radio" id="other" name="gender"
+                           value="Other">
+                    <label for="other">Other</label>
+                </div>
+
+                <p>Hobbies</p>
+
+                <div class="choice">
+                    <input type="checkbox" id="reading"
+                           name="hobbies" value="Reading">
+                    <label for="reading">Reading</label>
+                </div>
+
+                <div class="choice">
+                    <input type="checkbox" id="sports"
+                           name="hobbies" value="Sports">
+                    <label for="sports">Sports</label>
+                </div>
+
+                <div class="choice">
+                    <input type="checkbox" id="music"
+                           name="hobbies" value="Music">
+                    <label for="music">Music</label>
+                </div>
+
+    </fieldset>
+    <button type="submit" id="btn1" disabled>
+                Submit Registration
+            </button>
+<p id="message"></p>
+</form>
+</main>
+    </body>
+</html>

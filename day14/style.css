@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+box-sizing: border-box;
+}
+body{
+    background-color:  #eef2f7;
+    color: black;
+    padding: 30px 15px;
+}
+h1{
+text-align: center;
+    color: #244b80;
+    margin-bottom: 10px;
+}
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+p{
+    margin: 12px 0;
+}
+fieldset{
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    margin:20px ;
+    padding: 10px;
+    min-width: 0;
+}
+legend{
+    font-weight: bold;
+    color: #244b80;
+    padding: 8px 12px;
+    font-size: 24px;
+}
+label{
+    display: block;
+    margin: 12px;
+    font-weight: 600;
+    font-size: 18px;
+}
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.choice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.choice input {
+    width: auto;
+}
+
+.choice label {
+    margin: 0;
+}
+
+small {
+    display: block;
+    color: #555;
+    margin-bottom: 12px;
+}
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid #ff9800;
+    outline-offset: 3px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #2457a6;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+button:hover:not(:disabled) {
+    background: #163e7c;
+}
+
+button:disabled {
+    background: #999;
+    color: #eee;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+#message{
+    color: green;
+    text-align: center;
+}
