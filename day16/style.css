@@ -1,0 +1,171 @@
+    body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+h1, h2 {
+    color: blue;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+.container{
+    display: flex;
+    width: 900px;
+}
+.container div {
+    flex: 1;
+    background: skyblue;
+    padding: 30px;
+    border: 1px solid white;
+}
+.wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    flex: 1 1 250px;
+    width: 500px;
+}
+.wrap div{
+    background: pink;
+        padding: 30px;
+    border: 1px solid white;
+
+}
+.stick{
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.stick footer, .stick header{
+        text-align: center;
+    background-color: blueviolet;
+    color: white;
+    padding: 20px;
+
+}
+.stick main{
+ flex: 1;
+    padding: 20px;
+}
+.grid{
+ display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;    
+}
+.grid div{
+    background-color: lightcoral;
+    color: white;
+    padding: 15px;
+}
+.auto{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap:10px;
+}
+.auto div{
+    background-color: darkorange;
+    color: white;
+    padding: 20px;
+}
+.areas{
+     min-width: 768px;
+      display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "sidebar"
+        "main"
+        "footer";
+    gap: 10px;
+}
+.areas header { grid-area: header; }
+.areas aside { grid-area: sidebar; }
+.areas main { grid-area: main; }
+.areas footer { grid-area: footer; }
+
+.areas > * {
+    background: lightblue;
+    padding: 20px;
+}
+.span {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.span div {
+    background: violet;
+    padding: 25px;
+}
+.span div:nth-child(1) {
+    grid-column: span 2;
+}
+
+.span div:nth-child(2) {
+    grid-row: span 2;
+}
+
+.span div:last-child {
+    grid-column: 1 / -1;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.responsive {
+    font-size: clamp(20px, 5vw, 40px);
+}
+
+@media (min-width: 768px) {
+    body {
+        margin: 40px;
+    }
+}
+.button ,.hover_card{
+        transition: 0.2s;
+
+}
+button{
+    padding: 20px 30px;
+}
+button:hover, .hover-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px gray;
+}
+
+.hover-card {
+    padding: 30px;
+    background: lightblue;
+    margin-top: 15px;
+}
+.card {
+
+display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+}
+.card div{
+        background: gold;
+    padding: 30px;
+
+}
+.card {
+flex: 1 1 250;
+
+}
+@media (min-width: 768) {
+.card { grid-template-columns: repeat(2, 1fr); }
+}
+@media(min-width: 1024px)
+{
+.card { grid-template-columns: repeat(3, 1fr); }
+}
+.btn {
+transition: background 0.3;
+}
